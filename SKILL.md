@@ -88,3 +88,4 @@ description: >-
 
 ## 延伸参考手册（Progressive Disclosure）
 - 当需要更深入地做排版去噪、信息层级诊断与反“AI 味/广告腔文字堆砌”审稿时，按同样的**“先看陈述、做完后逐问反思”**流程查阅：[typography-hierarchy-guide.md](./references/typography-hierarchy-guide.md)。
+- 当需要为 HTML PPT / 课堂展示 / 专题汇报撰写、压缩或审校配套中文演讲稿时，按同样的**“先看陈述、做完后逐问反思”**流程查阅：[presentation-speech-guide.md](./references/presentation-speech-guide.md)。
