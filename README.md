@@ -13,7 +13,8 @@ interactive-web-narrative/
 ├── SKILL.md                                # 主规范：叙事节奏、视觉克制、中文文案五维审稿与双视口 QA
 └── references/
     ├── typography-hierarchy-guide.md       # 延伸手册 1：反“AI 味堆砌”与网页排版信息层级实战
-    └── presentation-speech-guide.md        # 延伸手册 2：中文课堂展示与 PPT 配套演讲稿写作与审稿
+    ├── presentation-speech-guide.md        # 延伸手册 2：中文课堂展示与 PPT 配套演讲稿写作与审稿
+    └── narrative-speech-based-motion.md    # 延伸手册 3：页面与演讲稿定稿后的语义 Motion & Trigger 四步编排
 ```
 
 ---
@@ -29,12 +30,13 @@ interactive-web-narrative/
 - 默认以**排版层级、摄影/实拍、清晰图解、SVG 与克制 CSS 动效**为核心，禁止为了“显得高级”强塞 Canvas 粒子、WebGL 或无意义的 3D 特效；
 - 仅当主题本身属于创意编程/生成艺术或用户明确要求时，才开启并叠加 `creative-coding-web`。
 
-### 3. 三大覆盖维度
-| 模块 | 核心解决的问题 |
+### 3. 四大模块与三阶段流转
+| 阶段 / 模块 | 核心解决的问题 |
 | :--- | :--- |
-| **[SKILL.md](./SKILL.md)** | 留白铺垫与镜头随重点移动、交互做减法、真实事实强校验、零黑框蒙版、单文件离线秒开（零外链阻塞）、`1180×750` 紧凑视口零碰撞 |
-| **[typography-hierarchy-guide.md](./references/typography-hierarchy-guide.md)** | 清理四角装饰癖、同义复读、教程腔、单屏文字砖头；建立三级信息上限、防断词/防孤字与右对齐/居中标点悬挂 |
-| **[presentation-speech-guide.md](./references/presentation-speech-guide.md)** | 按语速倒推演讲稿字数与翻页锚点、破除连续“一二三报数腔”、严审中文动宾搭配、根治英文直译式“的”字名词化与职场黑话 |
+| **阶段一 · [SKILL.md](./SKILL.md)** | 留白铺垫与镜头随重点移动、交互做减法、真实事实强校验、零黑框蒙版、单文件离线秒开、`1180×750` 紧凑视口零碰撞 |
+| **阶段一 · [typography-hierarchy-guide.md](./references/typography-hierarchy-guide.md)** | 清理四角装饰癖、同义复读、教程腔、单屏文字砖头；建立三级信息上限、防断词/防孤字与标点悬挂 |
+| **阶段二 · [presentation-speech-guide.md](./references/presentation-speech-guide.md)** | 按语速倒推演讲稿字数与翻页锚点、破除连续“一二三报数腔”、严审中文动宾搭配、根治英文直译式“的”字名词化与职场黑话 |
+| **阶段三 · [narrative-speech-based-motion.md](./references/narrative-speech-based-motion.md)** | 页面与演讲稿定稿后启动：先像精读论文一样吃透整篇命题、听众认知转折与每页形式层级，再检索开源动效库按语义选型，用纯 GPU `transform/opacity` 根治重排顶跳并贴合演讲停顿，最后实机 7 问严审 |
 
 ---
 

@@ -86,6 +86,7 @@ description: >-
 
 ---
 
-## 延伸参考手册（Progressive Disclosure）
-- 当需要更深入地做排版去噪、信息层级诊断与反“AI 味/广告腔文字堆砌”审稿时，按同样的**“先看陈述、做完后逐问反思”**流程查阅：[typography-hierarchy-guide.md](./references/typography-hierarchy-guide.md)。
-- 当需要为 HTML PPT / 课堂展示 / 专题汇报撰写、压缩或审校配套中文演讲稿时，按同样的**“先看陈述、做完后逐问反思”**流程查阅：[presentation-speech-guide.md](./references/presentation-speech-guide.md)。
+## 延伸参考手册（Progressive Disclosure · 严格按阶段启用）
+1. **排版去噪与层级审稿（阶段一 · 页面定稿）**：当需要更深入地做排版去噪、信息层级诊断与反“AI 味/广告腔文字堆砌”审稿时，按同样的**“先看陈述、做完后逐问反思”**流程查阅：[typography-hierarchy-guide.md](./references/typography-hierarchy-guide.md)。
+2. **配套中文演讲稿写作与审校（阶段二 · 演讲稿定稿）**：当需要为 HTML PPT / 课堂展示 / 专题汇报撰写、压缩或审校配套中文演讲稿时，查阅：[presentation-speech-guide.md](./references/presentation-speech-guide.md)。
+3. **基于叙事与演讲节奏的 Motion & Trigger 编排（阶段三 · 仅在页面与演讲稿均定稿后启动）**：当主页面与演讲稿均已定稿，需要为演示文稿设计契合语义、零重排顶跳、顺应演讲停顿的分拍动效与人体工学触发时，严格按四步流程（像精读论文一样吃透作品内容/认知转折/形式层级 → 检索开源动效库 → 纯 GPU 编码 → 实机 7 问审核）查阅：[narrative-speech-based-motion.md](./references/narrative-speech-based-motion.md)。
